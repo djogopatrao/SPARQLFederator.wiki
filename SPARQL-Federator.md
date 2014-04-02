@@ -1,0 +1,7 @@
+The possibility of combining open data from several sources is the great advantage of the semantic web. Since the publication of SPARQL 1.1 standard, several semantic web tools provided this funcionality. However, that has to be done manually by the user. Worse, if the user desires to perform inference on all data from several different sources, a complicated pipeline had to be set up.
+
+SPARQL Federator approach to these problems is by expanding queriesÇ
+
+* It automatically federate one query, based on previously filled ontologies
+* It expands OWL axioms into SPARQL, taking the source of information into consideration
+
