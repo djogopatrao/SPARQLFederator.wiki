@@ -5,3 +5,6 @@ SPARQL Federator approach to these problems is by expanding queries:
 * It automatically federate one query, based on previously filled ontologies
 * It expands OWL axioms into SPARQL, taking the source of information into consideration
 
+SPARQL Federator may also be useful when a single endpoint doesn't provide inference.
+
+
