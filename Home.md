@@ -26,6 +26,6 @@ SPARQL Federator may also be useful when inference is needed on a single endpoin
 
 SPARQL Federator needs three things to get its job done:
 
-* An OWL ontology telling where are the endpoints, and which properties and classes they have data about (the [[Ontologies|federation ontology]])
-* An OWL ontology containing axioms about the classes (the [[Ontologies|domain ontology]])
+* An OWL ontology telling where are the endpoints, and which properties and classes they have data about (the [[federation ontology|Ontologies#federation-ontology]])
+* An OWL ontology containing axioms about the classes (the [[domain ontology|Ontologies#domain-ontology]])
 * A SPARQL query
