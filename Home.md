@@ -1,4 +1,4 @@
-**Expand SPARQL queries to perform inference on multiple endpoints and relational databases.**
+**SPARQLFederator - Expand SPARQL queries to perform inference on multiple endpoints and relational databases.**
 
 SPARQLFederator is a tool that expands SPARQL queries to achieve reasoning over:
 
