@@ -13,19 +13,19 @@ SPARQLFederator is released under the GNU/GPL v3 license.
 
 ## What does it do?
 
-The possibility of combining open data from several sources is the great advantage of the semantic web. Since the publication of SPARQL 1.1 standard, several semantic web tools provided this funcionality. However, that has to be done manually by the user. Worse, if the user desires to perform inference on all data from several different sources, a complicated pipeline had to be set up.
+The possibility of combining open data from several sources is the great advantage of the semantic web. Since the publication of SPARQL 1.1 standard, several semantic web tools provided this funcionality. However, the specification of sources has to be done manually. Worse, if the user desires to perform inference on all data from several different sources, a complicated pipeline had to be set up.
 
-SPARQL Federator approach to these problems is by expanding queries:
+SPARQLFederator approaches those problems by query expansion:
 
-* It automatically federate one query, based on previously filled ontologies
-* It expands OWL axioms into SPARQL, taking the source of information into consideration
+* For each given triple, all endpoints are queries
+* When a queried class is part of an OWL axiom, it is expanded in its component parts and queried
 
-SPARQL Federator may also be useful when a single endpoint doesn't provide inference.
+SPARQL Federator may also be useful when inference is needed on a single endpoint without reasoning capabilities.
 
 ## How it is done?
 
 SPARQL Federator needs three things to get its job done:
 
-* An OWL ontology telling where are the endpoints, and which properties and classes they have data about (the **federation ontology**)
-* An OWL ontology containing axioms about the classes (the **domain ontology**)
+* An OWL ontology telling where are the endpoints, and which properties and classes they have data about (the [federation ontology])
+* An OWL ontology containing axioms about the classes (the [domain ontology])
 * A SPARQL query
