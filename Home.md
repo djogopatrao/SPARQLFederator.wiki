@@ -13,7 +13,7 @@ SPARQLFederator is released under the GNU/GPL v3 license.
 
 [[Contribute]]
 
-[[How to cite|Cite]]
+[[How to cite]]
 
 ## What does it do?
 
