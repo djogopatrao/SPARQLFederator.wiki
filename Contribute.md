@@ -2,4 +2,4 @@ SPARQLFederator is an open source project, started by me in 2013 as part of my P
 
 * Use it and report any bugs or features you feel it's necessary;
 * Solve bugs and implement features related in our [Issue Manager](https://github.com/djogopatrao/SPARQLFederator/issues);
-* [[Buy]] me pizza or scotch.
+* [[Buy]] me a pizza or a scotch.
