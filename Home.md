@@ -3,7 +3,7 @@
 SPARQLFederator is a tool that expands SPARQL queries to achieve reasoning over:
 
 * data distributed on several endpoints;
-* data on an endpoint withoug reasoning capabilities.
+* data on an endpoint without reasoning capabilities.
 
 SPARQLFederator is released under the GNU/GPL v3 license.
 
