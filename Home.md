@@ -11,18 +11,20 @@ SPARQLFederator is released under the GNU/GPL v3 license.
 
 [Get the code!](https://github.com/djogopatrao/SPARQLFederator)
 
+[[Use cases]]
+
 [[Contribute]]
 
 [[How to cite]]
 
 ## What does it do?
 
-The possibility of combining open data from several sources is the great advantage of the semantic web. Since the publication of SPARQL 1.1 standard, several semantic web tools provided this funcionality. However, the specification of sources has to be done manually. Worse, if the user desires to perform inference on all data from several different sources, a complicated pipeline had to be set up.
+The possibility of combining open data from several sources is the great advantage of the semantic web. Since the publication of SPARQL 1.1 standard, several semantic web tools provided this funcionality. However, the specification of sources has to be done manually. Worse, if the user desires to perform inference on all data from several different sources, a complicated pipeline has to be set up.
 
 SPARQLFederator approaches those problems by query expansion:
 
-* For each given triple, all endpoints are queries
-* When a queried class is part of an OWL axiom, it is expanded in its component parts and queried
+* For each given triple, all applicable endpoints are queried; its results are UNIONed.
+* When a queried class is part of an OWL axiom, it is expanded in its component parts.
 
 SPARQL Federator may also be useful when inference is needed on a single endpoint without reasoning capabilities.
 
