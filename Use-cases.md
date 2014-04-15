@@ -20,6 +20,9 @@ When the database is mapped to an ontology by an OBDA layer, these rules can be 
 * _CostumerWithMoreThan1MInvested_ SubClassOf _CostumerEligibleForPlatinumCard_
 * _CostumerWithMoreThan500KWorthTransactions_ and _CostumerForMoreThan12Months_  SubClassOf _CostumerEligibleForPlatinumCard_
 
+Those axioms, when present on the [[domain ontology|Ontologies]], will expand queries that include the class _CostumerEligibleForPlatinumCard_, substituting this class (which is not defined directly in the database) for an expression with the classes _CostumerWithMoreThan1MInvested_, _CostumerWithMoreThan500KWorthTransactions_ and _CostumerForMoreThan12Months_.
+
+
 ## Inference on a single endpoint
 
 There are several SPARQL endpoints avaliable in the internet, however not all of them provides inference capabilities.
