@@ -11,7 +11,7 @@ First you define the _Global Ontology_, which is how you want to view the consol
 
 Once one OBDA instance is configured and running for each database, SPARQLFederator can be used. Create a [[federation ontology|Ontologies]], listing all your OBDA instances and linking them to the applicable classes and properties (check the [[SPARQLFederator Semantics]] page to see all axioms supported by SPARQLFederator).
 
-## Inference on databases
+## Inference on relational databases
 
 Sometimes there's information that can be inferred from a database. For instance, in a bank database, all clients with more than a U$ 1,000,000 invested, or with monthly transactions above U$ 500,000 for more than 12 months may be eligible to get a platinum card. Representing this knowledge in a database view is possible, however that would require an database expert, and it would be too tightly coupled to that particular database implementation.
 
@@ -22,7 +22,6 @@ When the database is mapped to an ontology by an OBDA layer, these rules can be 
 
 Those axioms, when present on the [[domain ontology|Ontologies]], will expand queries that include the class _CostumerEligibleForPlatinumCard_, substituting this class (which is not defined directly in the database) for an expression with the classes _CostumerWithMoreThan1MInvested_, _CostumerWithMoreThan500KWorthTransactions_ and _CostumerForMoreThan12Months_.
 
-
 ## Inference on a single endpoint
 
-There are several SPARQL endpoints avaliable in the internet, however not all of them provides inference capabilities.
+There are several SPARQL endpoints avaliable in the internet, however not all of them provide inference capabilities. SPARQLFederator may be used in these cases to fill that gap. Any endpoint can be referred as a data source.
