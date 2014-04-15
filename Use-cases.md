@@ -1,5 +1,6 @@
 Some use cases in which SPARQLFederator may be of interest:
 
+
 ## Integration of relational databases
 
 This use case happens when there's the need to query data distributed across several relational databases. For instance, say that each branch of a bank has one database instance, and you need to get the balance of all of them. All databases contain similar information, however it could follow different modellings.
@@ -10,6 +11,10 @@ First you define the _Global Ontology_, which is how you want to view the consol
 
 Once one OBDA instance is configured and running for each database, SPARQLFederator can be used. Create a [[federation ontology|Ontologies]], listing all your OBDA instances and linking them to the applicable classes and properties (check the [[SPARQLFederator Semantics]] page to see all axioms supported by SPARQLFederator).
 
-## Semantic harmonization on databases
+## Inference on databases
+
+Sometimes there's information that can be inferred from a database. The relational approach is to write a view. TBC
 
 ## Inference on a single endpoint
+
+There are several SPARQL endpoints avaliable in the internet, however not all of them provides inference capabilities.
