@@ -13,7 +13,12 @@ Once one OBDA instance is configured and running for each database, SPARQLFedera
 
 ## Inference on databases
 
-Sometimes there's information that can be inferred from a database. The relational approach is to write a view. TBC
+Sometimes there's information that can be inferred from a database. For instance, in a bank database, all clients with more than a U$ 1,000,000 invested, or with monthly transactions above U$ 500,000 for more than 12 months may be eligible to get a platinum card. Representing this knowledge in a database view is possible, however that would require an database expert, and it would be too tightly coupled to that particular database implementation.
+
+When the database is mapped to an ontology by an OBDA layer, these rules can be expressed as _axioms_. If there are classes such as _CostumerWithMoreThan1MInvested_, _CostumerWithMoreThan500KWorthTransactions_ and _CostumerForMoreThan12Months_, this business rule can be expressed as:
+
+* _CostumerWithMoreThan1MInvested_ SubClassOf _CostumerEligibleForPlatinumCard_
+* _CostumerWithMoreThan500KWorthTransactions_ and _CostumerForMoreThan12Months_  SubClassOf _CostumerEligibleForPlatinumCard_
 
 ## Inference on a single endpoint
 
