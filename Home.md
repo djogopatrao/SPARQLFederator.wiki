@@ -7,7 +7,7 @@ SPARQLFederator is a tool that expands SPARQL queries to achieve reasoning over:
 
 SPARQLFederator is released under the GNU/GPL v3 license.
 
-[Try our live demo!](http://diogopatrao.com/)
+[Try our live demo!](http://ec2-54-187-13-111.us-west-2.compute.amazonaws.com/sparqlfederator_demo/)
 
 [Official repository](https://github.com/djogopatrao/SPARQLFederator)
 
