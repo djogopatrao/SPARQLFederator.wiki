@@ -11,6 +11,8 @@ SPARQLFederator is released under the GNU/GPL v3 license.
 
 [Get the code!](https://github.com/djogopatrao/SPARQLFederator)
 
+[Mailing list](https://groups.google.com/forum/#!forum/sparqlfederator)
+
 [[Use cases]]
 
 [[Contribute]]
@@ -37,4 +39,3 @@ SPARQL Federator needs three things to get its job done:
 * A SPARQL query
 
 It may return the expanded query, or run it (using the ARQ-Jena Library).
-
