@@ -12,5 +12,5 @@ The goal of SPARQLFederator is to support the OWL2-QL (efficient) and OWL2-EL (d
 #### OWL2QL 
 * ClassA EquivalentTo ClassB => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
 * ClassB EquivalentTo ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
-* ClassB DisjointClasses ClassA => ?
-* 
+* ClassB DisjointClasses ClassA => ? `SELECT ?x { ?x a ClassA. UNION ?x a [ rdf:type owl:Class; owl:complementOf ClassB ]. }`
+* ClassB ObjectComplementOf ClassA => ? `SELECT ?x { ?x a ClassA. UNION ?x a [ rdf:type owl:Class; owl:complementOf ClassB ]. }`
