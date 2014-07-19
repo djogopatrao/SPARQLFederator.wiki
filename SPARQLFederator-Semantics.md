@@ -1,18 +1,27 @@
-### Current status
+### Overview
 
-SPARQLFederator currently expand conjunctive queries, that is, those returning a list of instances of one or more classes at the same time.  Below are the currently supported inference types, and the expanded bit of SPARQL based on the query `SELECT ?x { ?x a ClassA }`:
+SPARQLFederator currently expand conjunctive queries, that is, those returning a list of instances of one or more classes at the same time. That is, when querying for a class, SPARQLFederator will expand it to the equivalent SPARQL query:
+
+* ClassA => `SELECT ?x { ?x a ClassA. }`
+* ClassA ClassB => `SELECT ?x { ?x a ClassA. ?x a ClassB. }`
+
+When the domain ontology contain axioms regarding ClassA, it will generate an SPARQL with the same semantics as described on OWL. Below two examples of currently implemented transformations:
 
 * ClassB SubClassOf ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
-* ( ClassB ObjectIntersectionOf ClassC ObjectIntersectionOf ... ) SubclassOf ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB; a ?classC; ... }`
+
+Here, as ClassA is a superclass of ClassB, we should union the results from both classes in SPARQL, by the UNION clause.
+
+* ( ClassB ObjectIntersectionOf ClassC ObjectIntersectionOf ... ) SubclassOf ClassA => `SELECT ?x { ?x a ClassA. UNION { ?x a ClassB; a ?classC; ... } }`
+
+In this other example, an intersection of several classes is defined as subclass of ClassA, so we deal with it using a construct similar to a JOIN in SPARQL.
 
 ### Goal
 
 The goal of SPARQLFederator is to support the OWL2-QL (efficient) and OWL2-EL (decidable) profiles of OWL2. Below we describe the semantics for other inference types to guide future implementation.
 
+#### OWL-2 QL 
 
-#### OWL2QL 
-
-The semantics of OWL2QL are defined at http://www.w3.org/TR/owl2-profiles/#OWL_2_QL; special attention to the 3.2.3 section, where syntactic restrictions are defined. (I) indicates what is currently implemented.
+The semantics of OWL-2 QL are defined at http://www.w3.org/TR/owl2-profiles/#OWL_2_QL; special attention to the 3.2.3 section, where syntactic restrictions are defined. (I) indicates what is currently implemented.
 
 * (I) ClassB SubClassOf ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
 * ClassA EquivalentTo ClassB => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
