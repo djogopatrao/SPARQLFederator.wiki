@@ -34,6 +34,7 @@ The semantics of OWL2QL are defined at http://www.w3.org/TR/owl2-profiles/#OWL_2
 * ClassAssertion
 * ObjectPropertyAssertion
 * DataPropertyAssertion
+
 #### Conjunctive query 
 
 Currently, we accept a list of classes URIs and the expanded query return the instances of the union of those classes. We would like to implement something like the "DL Query" tab in Protégé (http://protegewiki.stanford.edu/wiki/DLQueryTab) or SPARQL-DL (http://www.w3.org/2001/sw/wiki/SPARQL-DL):
