@@ -9,5 +9,8 @@ SPARQLFederator currently expand conjunctive queries, that is, those returning a
 
 The goal of SPARQLFederator is to support the OWL2-QL (efficient) and OWL2-EL (decidable) profiles of OWL2. Below we describe the semantics for other inference types to guide future implementation.
 
+#### OWL2QL 
 * ClassA EquivalentTo ClassB => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
-* ClassA EquivalentTo ClassB => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
+* ClassB EquivalentTo ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
+* ClassB DisjointClasses ClassA => ?
+* 
