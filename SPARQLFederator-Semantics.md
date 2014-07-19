@@ -12,8 +12,9 @@ The goal of SPARQLFederator is to support the OWL2-QL (efficient) and OWL2-EL (d
 
 #### OWL2QL 
 
-The semantics of OWL2QL are defined at http://www.w3.org/TR/owl2-profiles/#OWL_2_QL; special attention to the 3.2.3 section, where syntactic restrictions are defined.
+The semantics of OWL2QL are defined at http://www.w3.org/TR/owl2-profiles/#OWL_2_QL; special attention to the 3.2.3 section, where syntactic restrictions are defined. (I) indicates what is currently implemented.
 
+* (I) ClassB SubClassOf ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
 * ClassA EquivalentTo ClassB => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
 * ClassB EquivalentTo ClassA => `SELECT ?x { ?x a ClassA. UNION ?x a ClassB. }`
 * ClassB DisjointClasses ClassA => ? `SELECT ?x { ?x a ClassA. UNION ?x a [ rdf:type owl:Class; owl:complementOf ClassB ]. }`
