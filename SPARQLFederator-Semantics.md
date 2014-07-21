@@ -1,6 +1,6 @@
 ### Overview
 
-SPARQLFederator currently expand conjunctive queries, that is, those returning a list of instances of one or more classes at the same time. That is, when querying for a class, SPARQLFederator will expand it to the equivalent SPARQL query:
+SPARQLFederator currently expand conjunctive queries, that is, those returning a list of instances of one or more classes at the same time. When querying for a class, SPARQLFederator will expand it to the equivalent SPARQL query:
 
 * ClassA => `SELECT ?x { ?x a ClassA. }`
 * ClassA ClassB => `SELECT ?x { ?x a ClassA. ?x a ClassB. }`
